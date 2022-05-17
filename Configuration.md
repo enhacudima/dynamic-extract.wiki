@@ -12,3 +12,13 @@ If is true you must implement Laravel Auth`
 * `config: string all user must have this permission to make configurations`
 * `extract: string all user must have this permission to make extract`
 * `view_all: string all user must have this permission to access all extracted file`
+
+### Data base
+* `db_connection: string`
+
+### Preview Data 
+* `preview_limit: integer`
+* `interval: integer interval refresh Extract files`
+
+### Prefix
+* `prefix: string  prefix your route name and folder name`
