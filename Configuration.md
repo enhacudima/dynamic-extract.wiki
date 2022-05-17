@@ -22,3 +22,9 @@ If is true you must implement Laravel Auth`
 
 ### Prefix
 * `prefix: string  prefix your route name and folder name`
+
+### Queue
+* `queue: string make it true if you plan to use queue process`
+
+### Email
+* `email: array when you set queue true you have a chance to set you email`
