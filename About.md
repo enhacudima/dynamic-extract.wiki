@@ -1,0 +1,1 @@
+This package is for everyone who needs to manage tables or reports on a large scale without compromising data sharing.
